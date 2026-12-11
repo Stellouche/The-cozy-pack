@@ -1,0 +1,445 @@
+{
+  "site": {
+    "title": "The Cozy Pack | Găzduire și îngrijire pentru câini în Sânpetru, Brașov",
+    "description": "La The Cozy Pack, câinele tău stă în familie, în Sânpetru, lângă Brașov. Găzduire de zi și peste noapte, plimbări individuale și vizite la domiciliu."
+  },
+  "home": {
+    "topBar": "Găzduire și îngrijire pentru câini · Sânpetru, Brașov",
+    "heroEyebrow": "Ca într-o a doua casă",
+    "heroBadgeFirst": "Gașcă mică.",
+    "heroBadgeSecond": "Dragoste multă.",
+    "skip": "Mergi la conținut",
+    "navLabel": "Meniu principal",
+    "language": "Limba site-ului",
+    "menu": "Meniu",
+    "about": "Despre mine",
+    "services": "Servicii și tarife",
+    "how": "Cum funcționează",
+    "faq": "Întrebări frecvente",
+    "contact": "Contact",
+    "heroFirst": "Zile cu bucurie.",
+    "heroSecond": "Grijă ca acasă.",
+    "heroText": "Pleci din oraș sau ai o zi încărcată? Am grijă de câinele tău la mine acasă, cu plimbări, companie și timp pentru obiceiurile lui.",
+    "heroAction": "Cere o rezervare",
+    "heroNote": "Ne cunoaștem înainte de prima ședere.",
+    "fieldAlt": "Un golden retriever stă culcat în iarbă, lângă o minge",
+    "sofaAlt": "Un câine se odihnește pe canapea",
+    "fieldCaption": "Fotografie ilustrativă · Barnabas Davoti / Unsplash",
+    "sofaCaption": "Fotografie ilustrativă · Domingos Moreira / Pexels",
+    "proofHome": "Găzduire în familie",
+    "proofSmall": "Grup restrâns",
+    "proofNews": "Vești în imagini",
+    "proofHomeText": "Acasă, fără padocuri",
+    "proofSmallText": "Timp și atenție pentru fiecare",
+    "proofNewsText": "Poze din timpul șederii",
+    "aboutTitle": "Bună, sunt Stella.",
+    "aboutText": "Lucrez de acasă și îmi petrec zilele cu Yuumi, ciobănescul meu german, și cu Yoshi, spitzul meu pomeranian. Îmi place să cunosc fiecare câine și să descopăr ce îl face să se simtă în largul lui. Asta îmi doresc și pentru câinele tău.",
+    "aboutGarden": "Timp în grădină și plimbări în ritmul lui",
+    "aboutSeparate": "Locuri separate de odihnă, la nevoie",
+    "packTitle": "Fă cunoștință cu Yuumi și Yoshi.",
+    "packText": "Două firi cât se poate de diferite, în aceeași familie.",
+    "yuumi": "Curioasă și plină de energie, Yuumi e mereu gata de aventură. Îi place să exploreze pe afară, să învețe lucruri noi și să se joace cu ceilalți câini.",
+    "yoshi": "Yoshi e mic de statură, dar are personalitate din plin. E ghemotocul nostru pufos, mereu gata să descopere ce se întâmplă în jur.",
+    "servicesTitle": "Grijă pentru câinele tău,",
+    "servicesText": "De la o plimbare scurtă până la o ședere de weekend, găsim împreună varianta potrivită pentru câinele tău.",
+    "overnight": "Găzduire peste noapte",
+    "overnightText": "O zi și o noapte la mine acasă, în familie.",
+    "daycare": "Găzduire pe timpul zilei",
+    "daycareText": "Companie, joacă, odihnă și plimbări cât îți vezi de treburile tale.",
+    "walk": "Plimbări individuale",
+    "walkText": "O plimbare în ritmul câinelui tău.",
+    "visit": "Vizite la domiciliu",
+    "visitText": "Trec pe la tine acasă pentru hrană, companie și să văd cum se simte câinele tău.",
+    "pricesNote": "La găzduire, primele {grace} de minute peste durata inclusă sunt gratuite. După aceea, fiecare oră începută costă {rate} lei în plus. La șederile peste noapte, suplimentul pentru timpul rămas este de cel mult {cap} de lei.",
+    "pricingTerms": "Prima întâlnire este gratuită. Nu se percep suplimente în weekend sau de sărbătorile legale. Pentru mai mulți câini din aceeași familie, îți fac o ofertă personalizată. Poți anula gratuit cu cel puțin {hours} de ore înainte. Stella confirmă personal fiecare rezervare. Plata nu se face online.",
+    "howTitle": "Hai să ne",
+    "ask": "Trimite o cerere",
+    "askText": "Alege serviciul, spune-mi când ai nevoie de el și povestește-mi puțin despre câinele tău.",
+    "meet": "Ne cunoaștem",
+    "meetText": "Înainte de prima ședere ne întâlnim și vedem cum se simt câinii împreună.",
+    "confirm": "Îți confirm rezervarea",
+    "confirmText": "Îți confirm personal detaliile, ca să știi la ce să te aștepți.",
+    "galleryTitle": "Galerie",
+    "faqContent": {
+      "title": "Bine de știut.",
+      "eyebrow": "Pentru liniștea ta",
+      "intro": "Nu e ușor să îți lași câinele în grija cuiva nou. Îți povestesc aici cum decurge o ședere la mine.",
+      "categories": {
+        "stay": "Cum decurge șederea",
+        "wellbeing": "Cum se simte câinele tău",
+        "bookings": "Rezervări și detalii practice"
+      },
+      "questions": {
+        "where": {
+          "question": "Unde va sta câinele meu?",
+          "answer": "Îl primesc la mine acasă, în Sânpetru, fie că vine pentru câteva ore, fie că rămâne peste noapte. Avem o grădină și locuri liniștite în casă unde se poate odihni."
+        },
+        "kennel": {
+          "question": "Va sta într-un padoc sau într-o cușcă?",
+          "answer": "Nu. Câinii stau în casa mea. Dacă au nevoie de liniște, le pot pregăti un loc separat pentru odihnă."
+        },
+        "alone": {
+          "question": "Va rămâne singur?",
+          "answer": "Lucrez de acasă și sunt de obicei prin preajmă în timpul zilei. Spune-mi cum se descurcă atunci când rămâne singur și vorbim despre cum ar arăta o zi la mine."
+        },
+        "routine": {
+          "question": "Îi poți păstra programul de acasă?",
+          "answer": "Da. Spune-mi când mănâncă, când iese la plimbare și la ce oră se culcă. Îi organizez ziua ținând cont de obiceiurile lui."
+        },
+        "dogs": {
+          "question": "Îi va întâlni pe Yuumi și pe Yoshi?",
+          "answer": "Depinde de cum se simt câinii în preajma celorlalți. Vorbim despre asta la prima întâlnire și, dacă e nevoie, le pregătesc spații separate."
+        },
+        "breeds": {
+          "question": "Primești câini de orice rasă și talie?",
+          "answer": "Contează nevoile fiecărui câine. Spune-mi ce îi trebuie câinelui tău și cum se înțelege cu alți câini. Vedem împreună dacă i se potrivește casa mea."
+        },
+        "anxious": {
+          "question": "Ce facem dacă e timid sau anxios?",
+          "answer": "Spune-mi ce îl sperie și ce îl ajută să se liniștească. La prima întâlnire ne luăm timpul necesar ca să vedem cum se simte la mine."
+        },
+        "vaccinations": {
+          "question": "Ce vaccinuri trebuie să aibă?",
+          "answer": "Înainte de confirmarea șederii, spune-mi ce vaccinuri sunt trecute în carnetul lui. Îți spun atunci ce informații să aduci."
+        },
+        "emergency": {
+          "question": "Ce se întâmplă dacă apare o urgență veterinară?",
+          "answer": "Înainte de ședere, stabilim cum te pot contacta și la ce veterinar merge de obicei câinele tău. Dacă apare o urgență, cer ajutor veterinar și te contactez cât de repede pot."
+        },
+        "meet": {
+          "question": "Trebuie să ne întâlnim înainte de rezervare?",
+          "answer": "Da, înainte de prima ședere la mine. Câinele tău are ocazia să mă cunoască și să descopere locul, iar noi vorbim despre programul lui de acasă."
+        },
+        "bring": {
+          "question": "Ce trebuie să aduc pentru ședere?",
+          "answer": "Adu hrana cu care e obișnuit, lucrurile care îl ajută să se acomodeze și instrucțiunile pentru eventualele medicamente. Despre restul vorbim înainte de ședere."
+        },
+        "updates": {
+          "question": "Primesc poze sau videoclipuri?",
+          "answer": "Da, îți trimit poze sau videoclipuri scurte pe durata șederii, ca să vezi cum se simte."
+        },
+        "confirmation": {
+          "question": "Rezervarea se confirmă pe loc?",
+          "answer": "Nu. Îți confirm personal rezervarea după ce verific dacă sunt disponibilă și discutăm despre nevoile câinelui tău."
+        }
+      },
+      "contact": "Mai ai vreo întrebare? <link>Scrie-mi</link> și îți răspund cu drag."
+    },
+    "footer": {
+      "eyebrow": "Ținem legătura",
+      "title": "Hai să vorbim despre câinele tău.",
+      "intro": "Pregătești o plecare, ai nevoie de ajutor în timpul zilei sau ai vrea să ne cunoaștem mai întâi? M-aș bucura să-mi scrii.",
+      "booking": "Cere o rezervare",
+      "tagline": "Zile cu bucurie. Grijă ca acasă.",
+      "description": "Am grijă de câini la mine acasă, în Sânpetru, lângă Brașov.",
+      "explore": "Descoperă site-ul",
+      "services": "Servicii și tarife",
+      "stella": "Despre mine",
+      "pack": "Yuumi și Yoshi",
+      "how": "Cum funcționează",
+      "faq": "Bine de știut",
+      "contactHeading": "Contact",
+      "location": "Sânpetru, Brașov, România",
+      "languages": "Vorbesc engleză și franceză.",
+      "privacy": "Politica de confidențialitate",
+      "terms": "Condiții de utilizare",
+      "credit": "Design și dezvoltare: Stella."
+    },
+    "aboutEyebrow": "Grijă de aproape, la mine acasă",
+    "aboutRoutines": "Respect programul lui de masă și somn",
+    "aboutLanguages": "Vorbesc engleză și franceză",
+    "aboutPhotoAlt": "Portret cu Stella",
+    "packMediaPending": "Videoclip în pregătire",
+    "packEyebrow": "Familia din spatele The Cozy Pack",
+    "packMediaLabel": "Videoclip cu {name}",
+    "packPlay": "Pornește ambele videoclipuri",
+    "packPause": "Pune ambele videoclipuri pe pauză",
+    "packProfile": "Fă cunoștință cu {name}",
+    "quickActions": "Acces rapid la contact și rezervări",
+    "yuumiBreed": "Ciobănesc german din linie de lucru",
+    "yoshiBreed": "Spitz pomeranian",
+    "howEyebrow": "Pas cu pas",
+    "howTitleEnd": "cunoaștem.",
+    "first": "Mai întâi",
+    "next": "Apoi",
+    "then": "La final",
+    "servicesEyebrow": "Alege ce i se potrivește câinelui tău",
+    "servicesTitleEnd": "când ai nevoie.",
+    "overnightAction": "Cere găzduire peste noapte",
+    "daycareAction": "Cere găzduire de zi",
+    "walkAction": "Cere o plimbare",
+    "visitAction": "Cere o vizită"
+  },
+  "booking": {
+    "pageTitle": "Grijă ca acasă.",
+    "eyebrow": "Pregătim următoarea ședere",
+    "intro": "Spune-mi cu ce te pot ajuta și povestește-mi puțin despre câinele tău.",
+    "progress": "Pașii cererii de rezervare",
+    "optional": "(opțional)",
+    "dogIntro": "Fiecare câine are felul lui de a fi. Aș vrea să îl cunosc mai bine pe al tău, ca să se simtă în largul lui când e cu mine.",
+    "dogHelp": "Cu cât îl cunosc mai bine, cu atât îmi e mai ușor să am grijă de el. Spune-mi ce îi place să facă, ce îl sperie, cu ce e obișnuit sau orice altceva îl ajută să se simtă ca acasă.",
+    "dogPlaceholder": "Povestește-mi mai multe despre câinele tău…",
+    "back": "Înapoi",
+    "continue": "Continuă",
+    "returnReview": "Înapoi la rezumat",
+    "send": "Trimite cererea de rezervare",
+    "demoText": "Demonstrație de portofoliu. Folosește date fictive. Cererea de rezervare nu se trimite și nu se salvează.",
+    "demoBadge": "Mod demonstrativ",
+    "completeTitle": "Ai parcurs demonstrația.",
+    "completeText": "Cererea nu a fost trimisă și nu s-a făcut nicio rezervare. Datele pe care le-ai introdus au fost șterse.",
+    "returnHome": "Înapoi la pagina principală",
+    "summary": "Cererea ta",
+    "chooseForSummary": "Alege un serviciu pentru a vedea detaliile.",
+    "estimate": "Tarif estimativ",
+    "pricePending": "Tariful se confirmă ulterior",
+    "priceAmount": "{amount, number} lei",
+    "estimateNote": "Îți confirm personal prețul final și disponibilitatea.",
+    "pricing": {
+      "hoursMinutes": "{hours} h {minutes} min",
+      "hours": "{hours} h",
+      "minutes": "{minutes} min",
+      "base": "Tarif de bază",
+      "extra": "Ore suplimentare",
+      "extraAmount": "{hours} h × {rate} lei = {amount, number} lei",
+      "extraCapped": "{hours} h × {rate} lei, cu un plafon de {amount, number} lei",
+      "total": "Total estimat",
+      "travelLabel": "Costuri de deplasare",
+      "travelPending": "Le confirm personal, dacă se aplică",
+      "travelNote": "Îți confirm personal eventualele costuri de deplasare.",
+      "daycareLimit": "Pentru o ședere peste noapte sau de cel puțin {hours} de ore, alege găzduirea peste noapte."
+    },
+    "timeZone": "Datele și orele sunt afișate în ora locală a României.",
+    "edit": "Modifică",
+    "editSection": "Modifică secțiunea „{section}”",
+    "ageValue": "{value} {unit}",
+    "reviewNotice": "Trimiți o cerere. Rezervarea nu e încă confirmată. După ce citesc cererea, îți scriu personal ca să îți confirm disponibilitatea și, dacă e cazul, să stabilim prima întâlnire.",
+    "fixErrors": "Verifică rubricile marcate.",
+    "steps": {
+      "service": "Serviciu",
+      "dates": "Dată și oră",
+      "owner": "Datele tale",
+      "dog": "Câinele tău",
+      "review": "Rezumat"
+    },
+    "titles": {
+      "service": "Cu ce te pot ajuta?",
+      "dates": "Când ai nevoie de mine?",
+      "owner": "Cum te pot contacta?",
+      "dog": "Spune-mi despre câinele tău.",
+      "review": "Verifică detaliile cererii."
+    },
+    "groups": {
+      "general": "Date despre câine",
+      "behaviour": "Comportament și relația cu ceilalți",
+      "health": "Sănătate și bunăstare",
+      "routines": "Obiceiuri și alte detalii",
+      "needs": "Comportament și nevoi speciale"
+    },
+    "services": {
+      "overnight": "Găzduire peste noapte",
+      "daycare": "Găzduire de zi",
+      "walk": "Plimbare",
+      "visit": "Vizită la domiciliu"
+    },
+    "rates": {
+      "overnight": "{amount} lei / {hours} h",
+      "daycare": "{amount} lei pentru cel mult {hours} h",
+      "short": "{shortMinutes} min: {shortPrice} lei · {longMinutes} min: {longPrice} lei"
+    },
+    "fields": {
+      "service": "Serviciu",
+      "arrival": "Data sosirii",
+      "departure": "Data plecării",
+      "start": "Ora la care îl aduci",
+      "end": "Ora la care îl iei",
+      "serviceDate": "Data dorită",
+      "preferredTime": "Ora preferată",
+      "duration": "Durata",
+      "area": "Adresa sau zona",
+      "firstName": "Prenume",
+      "lastName": "Nume de familie",
+      "email": "Adresă de e-mail",
+      "phone": "Telefon / WhatsApp",
+      "method": "Cum preferi să te contactez?",
+      "dogName": "Numele câinelui",
+      "breed": "Rasă",
+      "age": "Vârstă",
+      "ageUnit": "Vârsta în luni sau ani",
+      "weight": "Greutate aproximativă (kg)",
+      "sex": "Sex",
+      "sterilised": "Este sterilizat?",
+      "spayed": "Este sterilizată?",
+      "neutered": "Este castrat?",
+      "social": "Cum se înțelege cu alți câini?",
+      "people": "Se simte în largul lui cu persoane pe care nu le cunoaște?",
+      "bite": "A mușcat vreodată o persoană sau un alt animal?",
+      "biteDetails": "Îmi poți spune în ce împrejurări s-a întâmplat?",
+      "vaccinations": "Are vaccinurile la zi?",
+      "allergies": "Are alergii?",
+      "allergyDetails": "Ce alergii are?",
+      "medication": "Ia vreun medicament?",
+      "medicationDetails": "Ce tratament urmează?",
+      "separation": "Se neliniștește când rămâne singur?",
+      "concerns": "Mai e ceva de știut despre sănătatea sau comportamentul lui?",
+      "routines": "Obiceiuri legate de mâncare, somn sau alte momente ale zilei",
+      "anything": "Mai e ceva ce ai vrea să știu?",
+      "communicationLanguage": "În ce limbă preferi să comunicăm?",
+      "websiteLanguage": "Limba site-ului"
+    },
+    "choices": {
+      "30": "30 de minute",
+      "60": "60 de minute",
+      "email": "E-mail",
+      "whatsapp": "WhatsApp",
+      "months": "luni",
+      "years": "ani",
+      "male": "Mascul",
+      "female": "Femelă",
+      "yes": "Da",
+      "no": "Nu",
+      "unsure": "Nu știu sigur",
+      "playful": "Prietenos și jucăuș",
+      "calm": "Prietenos, dar preferă câinii liniștiți",
+      "shy": "E timid sau are nevoie de timp să se acomodeze",
+      "reactive": "Reacționează puternic în preajma altor câini",
+      "space": "Preferă să stea separat",
+      "warm": "Are nevoie de timp să se acomodeze",
+      "en": "Engleză",
+      "ro": "Română",
+      "fr": "Franceză"
+    },
+    "errors": {
+      "required": "Completează această rubrică.",
+      "past": "Alege o dată sau o oră care încă nu a trecut, după ora României.",
+      "period": "Plecarea trebuie să fie după sosire. Pentru o ședere peste noapte, alege o zi de plecare după ziua sosirii.",
+      "overnightRequired": "Pentru această durată, alege găzduirea peste noapte.",
+      "email": "Verifică adresa de e-mail.",
+      "phone": "Verifică numărul de telefon.",
+      "age": "Introdu o vârstă de cel puțin zero luni sau ani.",
+      "weight": "Introdu o greutate mai mare decât zero.",
+      "time": "Alege o oră locală validă pentru ziua selectată."
+    },
+    "phoneHelp": "La acest număr te pot contacta și îți pot trimite vești pe WhatsApp.",
+    "calendar": {
+      "range": "Sosire și plecare",
+      "rangeValue": "{arrival} – {departure}",
+      "chooseDeparture": "Alege data plecării",
+      "choose": "Alege o dată",
+      "next": "Luna următoare",
+      "previous": "Luna anterioară",
+      "availability": "Îți confirm personal datele și disponibilitatea."
+    },
+    "submission": {
+      "received": "Am primit cererea ta.",
+      "reference": "Numărul de referință este {reference}.",
+      "sent": "Ți-am trimis un e-mail. Stella te va contacta personal ca să îți confirme disponibilitatea.",
+      "partial": "Stella a primit cererea, dar nu am reușit să trimitem e-mailul de confirmare a primirii. Păstrează numărul de referință. Nu e nevoie să trimiți cererea din nou.",
+      "invalid": "Verifică datele introduse, inclusiv zilele și orele alese, apoi încearcă din nou.",
+      "origin": "Nu am putut prelua cererea. Redeschide pagina de rezervare și încearcă din nou.",
+      "tooLarge": "Mesajul este prea lung. Scurtează detaliile din rubricile de text și încearcă din nou.",
+      "rateLimit": "Au fost prea multe încercări. Așteaptă puțin înainte să încerci din nou.",
+      "challenge": "Verificarea de securitate nu a reușit. Te rog să o refaci.",
+      "pending": "Cererea este deja în curs de trimitere. Așteaptă puțin înainte să verifici din nou.",
+      "unavailable": "Momentan, nu putem primi cereri online. Datele introduse sunt încă în formular.",
+      "delivery": "Nu am putut confirma primirea cererii. Datele tale sunt încă în formular. Dacă nu știi sigur dacă a ajuns, scrie-i Stellei înainte să mai încerci.",
+      "sending": "Se trimite cererea…"
+    },
+    "mail": {
+      "whatsapp": "Scrie pe WhatsApp",
+      "notProvided": "Fără detalii suplimentare",
+      "title": "Am primit cererea ta de rezervare",
+      "reference": "Număr de referință",
+      "received": "Primită la",
+      "greeting": "Bună, {owner}! Mulțumesc că mi-ai povestit despre {dog}. Am primit cererea ta.",
+      "next": "Rezervarea nu e încă confirmată. Verific disponibilitatea și îți scriu personal ca să vorbim despre pașii următori și, dacă e nevoie, să stabilim o primă întâlnire. — Stella"
+    },
+    "communicationLanguageHelp": "În română, pot comunica mai ales în scris.",
+    "seoTitle": "Cerere de găzduire și îngrijire în Sânpetru",
+    "seoDescription": "Cere găzduire de zi sau peste noapte, o plimbare ori o vizită la domiciliu, în Sânpetru, lângă Brașov.",
+    "reviewLegal": "Înainte să trimiți cererea, poți citi <privacy>politica de confidențialitate</privacy> și <terms>condițiile de prestare a serviciilor</terms>. Fiecare link se deschide într-o filă nouă."
+  },
+  "legal": {
+    "pending": "De completat înainte de lansarea comercială",
+    "back": "Înapoi la pagina principală",
+    "privacy": {
+      "title": "Politica de confidențialitate",
+      "description": "Află cum folosește The Cozy Pack datele din cererile de rezervare și ce servicii sunt implicate.",
+      "intro": "Aici găsești informații despre datele tale atunci când folosești site-ul, îi scrii Stellei sau trimiți o cerere de rezervare.",
+      "pending": "Rămân de confirmat identitatea și datele legale ale operatorului, contractele cu furnizorii și garanțiile aplicabile transferurilor, precum și termenele de păstrare a cererilor, rezervărilor, copiilor de siguranță și jurnalelor de găzduire.",
+      "sections": {
+        "identity": {
+          "title": "Cine se ocupă de datele tale?",
+          "text": "Stella răspunde la cererile pentru The Cozy Pack, în Sânpetru, lângă Brașov. Pentru întrebări sau cereri legate de datele tale, scrie la <contact>adresa noastră de contact</contact>. Datele legale ale operatorului rămân de completat înainte de lansarea comercială."
+        },
+        "data": {
+          "title": "Ce date ajung la noi?",
+          "text": "Formularul cere numele, adresa de e-mail, numărul de telefon sau WhatsApp, metoda și limba preferate pentru a lua legătura cu tine, precum și limba site-ului. Mai cere serviciul, datele, orele și, dacă e nevoie, adresa sau zona. Despre câine, întrebăm ce vârstă are și alte date de identificare, cum se comportă, dacă a mușcat vreodată și ce trebuie să știm despre vaccinuri, alergii, tratamente sau obiceiuri. Poți adăuga observații. La trimitere, cererea primește un număr de referință și o dată de primire. Trimite doar ce ne ajută să avem grijă de câine. Nu îți cerem date despre sănătatea ta sau date de plată."
+        },
+        "purposes": {
+          "title": "La ce folosim datele?",
+          "text": "Le folosim ca să îți răspundem, să estimăm tariful, să vedem dacă serviciul i se potrivește câinelui tău și să stabilim prima întâlnire și rezervarea. Temeiul este efectuarea demersurilor înaintea încheierii contractului, la cererea ta, sau executarea contractului dacă rezervarea se încheie (articolul 6 alineatul (1) litera (b) din RGPD). Securitatea formularului, prevenirea spamului și a cererilor duplicate țin de interesul legitim (litera (f)). <gdpr>Consultă regulamentul</gdpr>."
+        },
+        "delivery": {
+          "title": "Cine primește datele?",
+          "text": "Când sunt active rezervările reale, site-ul trimite cererea completă către adresa profesională a Stellei prin Gmail și un mesaj de confirmare a primirii la adresa pe care ai introdus-o. Sunt implicați Stella, Google/Gmail, furnizorul de găzduire și, dacă verificarea este activă, Cloudflare. Stella folosește datele de contact ca să îți răspundă. Îți poate scrie direct pe WhatsApp dacă ai ales această opțiune. Site-ul nu are integrare cu WhatsApp."
+        },
+        "retention": {
+          "title": "Cât timp sunt păstrate datele?",
+          "text": "Site-ul nu are o bază de date pentru rezervări. Datele unui formular netrimis rămân în pagina deschisă și nu sunt salvate în spațiul de stocare al browserului. Cererile și răspunsurile rămân în căsuța de e-mail. Termenele de păstrare a mesajelor urmează să fie stabilite. Înregistrările tehnice din memorie pentru prevenirea abuzurilor și a dublurilor expiră după o oră sau după 24 de ore, în funcție de scop. Termenele pentru jurnalele și copiile de siguranță ale găzduirii rămân de confirmat."
+        },
+        "cookies": {
+          "title": "Cookie-uri și servicii externe",
+          "text": "Cookie-ul de sesiune NEXT_LOCALE ajută la navigarea între limbile site-ului. Site-ul nu folosește instrumente de analiză a traficului sau de urmărire publicitară. Când rezervările sunt deschise publicului, la ultima etapă se încarcă Cloudflare Turnstile pentru a depista trimiterile automate. Acesta poate prelucra semnale despre browser, dispozitiv și rețea. Setările finale ale găzduirii și ale modulului trebuie verificate pentru a identifica eventuale alte cookie-uri. <cloudflare>Informații de confidențialitate pentru Turnstile</cloudflare>."
+        },
+        "transfers": {
+          "title": "Transferuri internaționale",
+          "text": "Gmail și, în funcție de configurare, Cloudflare sau furnizorul de găzduire pot prelucra date în afara Spațiului Economic European. Destinațiile, rolurile contractuale și garanțiile aplicabile conturilor și găzduirii folosite trebuie confirmate înainte de lansare. <google>Politica de confidențialitate Google</google> · <transfers>Informații Google despre transferuri</transfers>."
+        },
+        "rights": {
+          "title": "Ce drepturi ai?",
+          "text": "În condițiile prevăzute de lege, poți cere accesul la date, rectificarea sau ștergerea lor, restricționarea prelucrării ori portabilitatea și te poți opune prelucrării bazate pe interes legitim. Pentru a face o cerere, scrie la <contact>adresa noastră de contact</contact>. Poți depune și o plângere la o autoritate de supraveghere, inclusiv la <authority>autoritatea română pentru protecția datelor (ANSPDCP)</authority>."
+        }
+      }
+    },
+    "terms": {
+      "title": "Condiții de prestare a serviciilor",
+      "description": "Serviciile, tarifele și condițiile de rezervare și anulare ale The Cozy Pack în Sânpetru, lângă Brașov.",
+      "intro": "Aici găsești serviciile oferite de The Cozy Pack și regulile care se aplică rezervărilor.",
+      "pending": "Rămân de confirmat identitatea legală a prestatorului și mențiunile obligatorii, plata și facturarea, încheierea contractului, dreptul de retragere și procedurile de reclamații aplicabile, precum și eventualele condiții de anulare cu mai puțin de 48 de ore înainte.",
+      "sections": {
+        "services": {
+          "title": "Servicii",
+          "text": "The Cozy Pack oferă găzduire peste noapte, găzduire de zi, plimbări individuale și vizite la domiciliu în Sânpetru și în împrejurimi."
+        },
+        "rates": {
+          "title": "Tarife și timp suplimentar",
+          "text": "La găzduirea peste noapte, fiecare perioadă completă de {limit} de ore se taxează la tariful afișat, iar minimul este tariful unei perioade. Găzduirea de zi include durata din grilă. Primele {grace} de minute peste durata inclusă sunt gratuite, apoi fiecare oră începută costă {rate} lei în plus. La șederile peste noapte, suplimentul pentru timpul rămas este de cel mult {cap} de lei. Pentru o noapte sau o ședere de cel puțin {limit} de ore, alege găzduirea peste noapte. Nu se percep suplimente în weekend sau de sărbătorile legale. Pentru mai mulți câini din aceeași familie, Stella îți oferă un deviz personalizat."
+        },
+        "confirmation": {
+          "title": "Cererea și confirmarea rezervării",
+          "text": "Formularul trimite o cerere. E-mailul automat confirmă doar primirea ei. Stella verifică disponibilitatea și dacă serviciul i se potrivește câinelui tău, apoi confirmă personal rezervarea și prețul final. Prima întâlnire este gratuită."
+        },
+        "compatibility": {
+          "title": "Întâlnirea cu ceilalți câini",
+          "text": "Prezentările se fac în funcție de cum se înțeleg câinii. Stella discută cu tine despre asta la prima întâlnire și poate pregăti spații separate dacă e nevoie."
+        },
+        "care": {
+          "title": "Ce trebuie să știm despre câine",
+          "text": "Spune-ne ce e important pentru a avea grijă de el, inclusiv obiceiurile, comportamentul, nevoile de sănătate și eventualele tratamente. Anunț-o pe Stella dacă se schimbă ceva înainte de ședere."
+        },
+        "travel": {
+          "title": "Deplasări",
+          "text": "Dacă există costuri de deplasare, Stella le confirmă personal odată cu prețul final."
+        },
+        "cancellation": {
+          "title": "Anulări",
+          "text": "Poți anula gratuit cu cel puțin {hours} de ore înainte de începerea serviciului. Această regulă nu limitează drepturile legale ale consumatorilor. Pentru a anula sau a discuta o modificare, scrie la <contact>The Cozy Pack</contact>."
+        },
+        "payment": {
+          "title": "Plată",
+          "text": "Site-ul nu acceptă plăți online."
+        }
+      }
+    }
+  }
+}

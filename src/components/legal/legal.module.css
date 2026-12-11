@@ -1,0 +1,13 @@
+.main { padding-block: clamp(2.5rem, 6vw, 5rem); }
+.content { max-width: 54rem; }
+.content h1 { font-size: clamp(2.35rem, 6vw, 4.25rem); }
+.intro { margin-top: 1rem; font-size: 1.08rem; }
+.section { margin-top: 1.75rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+.section h2 { margin-bottom: .65rem; font-size: clamp(1.45rem, 3vw, 2rem); text-wrap: initial; }
+.rates { margin: 0 0 .75rem; }
+.rates div { display: flex; flex-wrap: wrap; gap: .15rem 1rem; justify-content: space-between; padding-block: .35rem; }
+.rates dt { font-weight: 650; }
+.rates dd { margin: 0; }
+.pending { padding: 1rem; background: var(--vanilla); }
+.back { margin-top: 1.5rem; }
+.content a { text-underline-offset: .2em; overflow-wrap: anywhere; }

@@ -1,0 +1,445 @@
+{
+  "site": {
+    "title": "The Cozy Pack | Garde canine familiale à Sânpetru",
+    "description": "Garde canine familiale avec nuitée ou à la journée, promenades individuelles et visites à domicile près de Brașov."
+  },
+  "home": {
+    "topBar": "Garde canine familiale · Sânpetru, Brașov",
+    "heroEyebrow": "Un peu comme à la maison",
+    "heroBadgeFirst": "Petite meute.",
+    "heroBadgeSecond": "Grand amour.",
+    "skip": "Aller au contenu",
+    "navLabel": "Navigation principale",
+    "language": "Langue",
+    "menu": "Menu",
+    "about": "Faisons connaissance",
+    "services": "Services et tarifs",
+    "how": "Déroulement",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "heroFirst": "De belles journées.",
+    "heroSecond": "Des séjours douillets.",
+    "heroText": "Vous partez ou votre journée s’annonce chargée ? J’accueille votre chien chez moi, avec ses habitudes, des promenades et beaucoup de compagnie.",
+    "heroAction": "Demander une réservation",
+    "heroNote": "On se rencontre avant son premier séjour.",
+    "fieldAlt": "Golden retriever couché dans l’herbe avec une balle",
+    "sofaAlt": "Chien qui se repose sur un canapé",
+    "fieldCaption": "Photo d’illustration · Barnabas Davoti / Unsplash",
+    "sofaCaption": "Photo d’illustration · Domingos Moreira / Pexels",
+    "proofHome": "À la maison",
+    "proofSmall": "En petit comité",
+    "proofNews": "Des photos",
+    "proofHomeText": "Sans chenil",
+    "proofSmallText": "Au calme, avec une attention personnelle",
+    "proofNewsText": "Des nouvelles pendant la garde",
+    "aboutTitle": "Bonjour, moi c’est Stella.",
+    "aboutText": "Je travaille depuis chez moi et je partage mes journées avec Yuumi, mon berger allemand, et Yoshi, mon spitz poméranien. J’aime apprendre à connaître les chiens et leurs besoins. Je tiens à ce que votre chien se sente à l’aise et bien entouré.",
+    "aboutGarden": "Jardin et promenades adaptés à votre chien",
+    "aboutSeparate": "Espaces de repos séparés si besoin",
+    "packTitle": "Faites connaissance avec la meute.",
+    "packText": "Deux personnalités très différentes, une seule petite famille.",
+    "yuumi": "Curieuse, pleine d’énergie et toujours partante pour l’aventure. Yuumi adore explorer le grand air, apprendre de nouvelles choses et jouer avec ses copains chiens.",
+    "yoshi": "Petit par la taille, grand par la personnalité. Yoshi est notre petite boule de poils, toujours prête à explorer le monde qui l’entoure.",
+    "servicesTitle": "À chaque journée",
+    "servicesText": "D’une courte promenade à un week-end de garde, on trouvera un rythme qui convient à votre chien.",
+    "overnight": "Garde avec nuitée",
+    "overnightText": "Une journée et une nuit dans une maison familiale.",
+    "daycare": "Garde à la journée",
+    "daycareText": "De la compagnie, des jeux, du repos et des promenades pendant votre journée.",
+    "walk": "Promenades",
+    "walkText": "Des promenades individuelles au rythme de votre chien.",
+    "visit": "Visites à domicile",
+    "visitText": "Repas, compagnie et un passage chez vous.",
+    "pricesNote": "Pour les gardes avec ou sans nuitée, les {grace} premières minutes de dépassement sont offertes, puis chaque heure entamée coûte {rate} lei. Pour les nuitées, le supplément est plafonné à {cap} lei sur la période restante.",
+    "pricingTerms": "Première rencontre gratuite. Aucun supplément le week-end ni les jours fériés. Devis personnalisé pour plusieurs chiens d’un même foyer. Annulation gratuite au moins {hours} h avant la prestation. Stella confirme chaque réservation personnellement. Aucun paiement en ligne.",
+    "howTitle": "Faisons",
+    "ask": "Envoyez une demande",
+    "askText": "Choisissez le service et vos dates, puis parlez-moi un peu de votre chien.",
+    "meet": "Rencontrons-nous",
+    "meetText": "Avant la première garde à la maison, on se rencontre pour voir si les chiens sont à l’aise ensemble.",
+    "confirm": "Confirmation du séjour",
+    "confirmText": "Je vous confirme les détails personnellement pour que vous sachiez comment se passera le séjour.",
+    "galleryTitle": "Galerie",
+    "faqContent": {
+      "title": "Bon à savoir.",
+      "eyebrow": "Pour avoir l’esprit tranquille",
+      "intro": "Confier son chien à quelqu’un de nouveau, c’est une étape importante. Voici quelques repères sur la façon dont je l’accueillerai chez moi.",
+      "categories": {
+        "stay": "Le séjour de votre chien",
+        "wellbeing": "Entente et bien-être",
+        "bookings": "Réservations et infos pratiques"
+      },
+      "questions": {
+        "where": {
+          "question": "Où mon chien sera-t-il accueilli ?",
+          "answer": "Pour la garde à la journée et les nuitées, j’accueille votre chien chez moi, à Sânpetru. Il y a un jardin pour prendre l’air et des espaces calmes pour se reposer à l’intérieur."
+        },
+        "kennel": {
+          "question": "Mon chien sera-t-il gardé dans un chenil ou une cage ?",
+          "answer": "Non. J’accueille les chiens dans ma maison et je peux leur aménager un espace de repos séparé s’ils ont besoin de calme."
+        },
+        "alone": {
+          "question": "Mon chien sera-t-il laissé seul ?",
+          "answer": "Je travaille de chez moi et je suis généralement présente en journée. Dites-moi comment votre chien vit les moments de solitude et on verra ensemble comment organiser son séjour."
+        },
+        "routine": {
+          "question": "Pouvez-vous respecter les habitudes de mon chien ?",
+          "answer": "Oui, parlez-moi de ses horaires de repas, de ses promenades et de l’heure de son coucher. Je m’appuierai sur ces repères pour organiser ses journées."
+        },
+        "dogs": {
+          "question": "Mon chien rencontrera-t-il Yuumi et Yoshi ?",
+          "answer": "Cela dépend de la façon dont les chiens se sentent ensemble. On en parlera lors de notre première rencontre et je peux prévoir des espaces séparés si besoin."
+        },
+        "breeds": {
+          "question": "Acceptez-vous les chiens de toutes races et de toutes tailles ?",
+          "answer": "Je regarde les besoins de chaque chien. Parlez-moi du vôtre et de ses relations avec les autres chiens pour qu’on voie si mon accueil lui convient."
+        },
+        "anxious": {
+          "question": "Et si mon chien est timide ou anxieux ?",
+          "answer": "Dites-moi ce qui l’aide à se détendre et ce qui l’inquiète. On peut prendre notre temps lors de la première rencontre et voir comment il se sent chez moi."
+        },
+        "vaccinations": {
+          "question": "Quels vaccins sont nécessaires ?",
+          "answer": "Parlez-moi du carnet de vaccination de votre chien avant qu’on confirme le séjour. On verra ensemble quelles informations apporter."
+        },
+        "emergency": {
+          "question": "Que se passe-t-il en cas d’urgence vétérinaire ?",
+          "answer": "Avant le séjour, on voit comment vous joindre et quel vétérinaire suit habituellement votre chien. En cas d’urgence, je demanderai une aide vétérinaire et je vous contacterai dès que possible."
+        },
+        "meet": {
+          "question": "Faut-il se rencontrer avant de réserver ?",
+          "answer": "Oui, pour une première garde chez moi. Votre chien pourra me rencontrer et découvrir les lieux, et nous prendrons le temps de parler de ses habitudes."
+        },
+        "bring": {
+          "question": "Que dois-je apporter pour le séjour de mon chien ?",
+          "answer": "Prévoyez sa nourriture habituelle, les affaires familières qui le rassurent et les consignes pour ses éventuels médicaments. On fera le point sur le reste avant son séjour."
+        },
+        "updates": {
+          "question": "Recevrai-je des photos et des vidéos ?",
+          "answer": "Oui, je vous enverrai des photos ou de courtes vidéos pendant le séjour pour vous donner de ses nouvelles."
+        },
+        "confirmation": {
+          "question": "Ma réservation est-elle confirmée immédiatement ?",
+          "answer": "Non. Je vous la confirme personnellement après avoir vérifié mes disponibilités et discuté avec vous des besoins de votre chien."
+        }
+      },
+      "contact": "Une autre question sur le séjour de votre chien ? <link>Contactez-moi</link>."
+    },
+    "footer": {
+      "eyebrow": "Prenons contact",
+      "title": "Parlons de votre chien.",
+      "intro": "Vous préparez un voyage, vous avez besoin d’un coup de main en journée ou vous aimeriez d’abord faire connaissance ? Je serai ravie d’avoir de vos nouvelles.",
+      "booking": "Demander une réservation",
+      "tagline": "De belles journées. Des séjours douillets.",
+      "description": "Garde canine personnalisée chez moi, à Sânpetru, près de Brașov.",
+      "explore": "À découvrir",
+      "services": "Services et tarifs",
+      "stella": "Rencontrer Stella",
+      "pack": "Rencontrer la meute",
+      "how": "Déroulement",
+      "faq": "Bon à savoir",
+      "contactHeading": "Contact",
+      "location": "Sânpetru, Brașov, Roumanie",
+      "languages": "Je parle anglais et français.",
+      "privacy": "Politique de confidentialité",
+      "terms": "Conditions d’utilisation",
+      "credit": "Conçu et développé par Stella."
+    },
+    "aboutEyebrow": "Une vraie maison, une vraie personne",
+    "aboutRoutines": "Respect de ses habitudes de sommeil et de repas",
+    "aboutLanguages": "Échanges possibles en anglais et en français",
+    "aboutPhotoAlt": "Portrait de Stella",
+    "packMediaPending": "Vidéo personnelle à venir",
+    "packEyebrow": "La petite famille derrière le projet",
+    "packMediaLabel": "Portrait de {name}",
+    "packPlay": "Lire les deux vidéos",
+    "packPause": "Mettre les deux vidéos en pause",
+    "packProfile": "Rencontrer {name}",
+    "quickActions": "Contact et réservation",
+    "yuumiBreed": "Berger allemand de lignée de travail",
+    "yoshiBreed": "Spitz poméranien",
+    "howEyebrow": "À votre rythme",
+    "howTitleEnd": "connaissance.",
+    "first": "D’abord",
+    "next": "Ensuite",
+    "then": "Enfin",
+    "servicesEyebrow": "Choisissez ce qui vous convient",
+    "servicesTitleEnd": "sa garde.",
+    "overnightAction": "Demander une nuitée",
+    "daycareAction": "Demander une garde à la journée",
+    "walkAction": "Demander une promenade",
+    "visitAction": "Demander une visite"
+  },
+  "booking": {
+    "pageTitle": "Un peu comme à la maison.",
+    "eyebrow": "Préparons son prochain séjour",
+    "intro": "Parlez-moi de ce dont vous avez besoin et de votre compagnon à quatre pattes.",
+    "progress": "Progression de la demande",
+    "optional": "(facultatif)",
+    "dogIntro": "Chaque chien est différent. J’aimerais en savoir un peu plus sur le vôtre pour qu’il se sente le mieux possible avec moi.",
+    "dogHelp": "Mieux je connais votre chien, mieux je peux m’occuper de lui. Parlez-moi de ses petites habitudes, de ses activités préférées, de ses peurs ou de ce qui l’aide à se sentir en sécurité et comme à la maison.",
+    "dogPlaceholder": "Parlez-moi un peu plus de votre chien…",
+    "back": "Retour",
+    "continue": "Continuer",
+    "returnReview": "Revenir au récapitulatif",
+    "send": "Envoyer la demande de réservation",
+    "demoText": "Démo de portfolio. Utilisez des informations fictives. Aucune demande de réservation n’est envoyée ni enregistrée.",
+    "demoBadge": "Fin de la démo",
+    "completeTitle": "Vous avez terminé la démo.",
+    "completeText": "Aucune demande n’a été envoyée et aucune réservation n’a été effectuée. Les informations saisies ont été effacées.",
+    "returnHome": "Revenir à l’accueil",
+    "summary": "Votre demande",
+    "chooseForSummary": "Choisissez un service pour le voir ici.",
+    "estimate": "Tarif estimatif",
+    "pricePending": "À confirmer ensemble",
+    "priceAmount": "{amount, number} lei",
+    "estimateNote": "Je vous confirmerai personnellement le tarif final et mes disponibilités.",
+    "pricing": {
+      "hoursMinutes": "{hours} h {minutes} min",
+      "hours": "{hours} h",
+      "minutes": "{minutes} min",
+      "base": "Tarif de base",
+      "extra": "Heures supplémentaires",
+      "extraAmount": "{hours} h × {rate} lei = {amount, number} lei",
+      "extraCapped": "{hours} h × {rate} lei, plafonné à {amount, number} lei",
+      "total": "Total estimé",
+      "travelLabel": "Frais de déplacement",
+      "travelPending": "À confirmer personnellement si nécessaire",
+      "travelNote": "Je vous confirmerai les éventuels frais de déplacement.",
+      "daycareLimit": "Pour une garde avec nuitée ou de {hours} h et plus, choisissez « Garde avec nuitée »."
+    },
+    "timeZone": "Les dates et heures sont celles de Sânpetru (Europe/Bucharest).",
+    "edit": "Modifier",
+    "editSection": "Modifier la section « {section} »",
+    "ageValue": "{value} {unit}",
+    "reviewNotice": "Ceci est une demande de réservation. La réservation reste à confirmer. Je consulterai vos informations et vous contacterai personnellement pour confirmer mes disponibilités et organiser une première rencontre si nécessaire.",
+    "fixErrors": "Vérifiez les champs signalés.",
+    "steps": {
+      "service": "Service",
+      "dates": "Dates",
+      "owner": "Vous",
+      "dog": "Votre chien",
+      "review": "Récapitulatif"
+    },
+    "titles": {
+      "service": "Comment puis-je vous aider ?",
+      "dates": "Quand avez-vous besoin de moi ?",
+      "owner": "Faisons connaissance.",
+      "dog": "Rencontrons votre chien.",
+      "review": "Vérifions ensemble."
+    },
+    "groups": {
+      "general": "Informations générales",
+      "behaviour": "Comportement et sociabilité",
+      "health": "Santé et bien-être",
+      "routines": "Habitudes et informations complémentaires",
+      "needs": "Comportement et besoins particuliers"
+    },
+    "services": {
+      "overnight": "Garde avec nuitée",
+      "daycare": "Garde à la journée",
+      "walk": "Promenade",
+      "visit": "Visite à domicile"
+    },
+    "rates": {
+      "overnight": "{amount} lei / {hours} h",
+      "daycare": "{amount} lei jusqu’à {hours} h",
+      "short": "{shortMinutes} min : {shortPrice} lei · {longMinutes} min : {longPrice} lei"
+    },
+    "fields": {
+      "service": "Service",
+      "arrival": "Date d’arrivée",
+      "departure": "Date de départ",
+      "start": "Heure d’arrivée",
+      "end": "Heure de départ",
+      "serviceDate": "Date souhaitée",
+      "preferredTime": "Heure souhaitée",
+      "duration": "Durée",
+      "area": "Adresse ou secteur d’intervention",
+      "firstName": "Prénom",
+      "lastName": "Nom",
+      "email": "Adresse e-mail",
+      "phone": "Téléphone / WhatsApp",
+      "method": "Moyen de contact préféré",
+      "communicationLanguage": "Langue de communication préférée",
+      "websiteLanguage": "Langue du site",
+      "dogName": "Prénom du chien",
+      "breed": "Race",
+      "age": "Âge",
+      "ageUnit": "Unité d’âge",
+      "weight": "Poids approximatif (kg)",
+      "sex": "Sexe",
+      "sterilised": "Votre chien est-il stérilisé ?",
+      "spayed": "Est-elle stérilisée ?",
+      "neutered": "Est-il castré ?",
+      "social": "Comment se sent votre chien avec les autres chiens ?",
+      "people": "Est-il à l’aise avec les personnes qu’il ne connaît pas ?",
+      "bite": "A-t-il déjà mordu une personne ou un autre animal ?",
+      "biteDetails": "Que se passait-il à ce moment-là ?",
+      "vaccinations": "Ses vaccins sont-ils à jour ?",
+      "allergies": "Votre chien a-t-il des allergies ?",
+      "allergyDetails": "Précisez ses allergies",
+      "medication": "Prend-il des médicaments ?",
+      "medicationDetails": "Précisez son traitement",
+      "separation": "Est-il anxieux quand il est séparé de vous ?",
+      "concerns": "D’autres points à signaler sur sa santé ou son comportement ?",
+      "routines": "Habitudes de repas, de sommeil ou autres routines",
+      "anything": "Autre chose que je devrais savoir ?"
+    },
+    "choices": {
+      "30": "30 minutes",
+      "60": "60 minutes",
+      "email": "E-mail",
+      "whatsapp": "WhatsApp",
+      "en": "Anglais",
+      "ro": "Roumain",
+      "fr": "Français",
+      "months": "mois",
+      "years": "ans",
+      "male": "Mâle",
+      "female": "Femelle",
+      "yes": "Oui",
+      "no": "Non",
+      "unsure": "Je ne sais pas",
+      "playful": "Sociable et joueur",
+      "calm": "Sociable, mais préfère une compagnie calme",
+      "shy": "Timide ou a besoin de temps pour s’adapter",
+      "reactive": "Réactif avec les autres chiens",
+      "space": "Préfère avoir son espace",
+      "warm": "A besoin de temps pour être à l’aise"
+    },
+    "errors": {
+      "required": "Renseignez ce champ.",
+      "past": "Choisissez une date ou une heure à venir à Sânpetru.",
+      "period": "Le départ doit suivre l’arrivée. Pour une nuitée, choisissez une date de départ ultérieure.",
+      "overnightRequired": "Choisissez « Garde avec nuitée » pour cette durée.",
+      "email": "Saisissez une adresse e-mail valide.",
+      "phone": "Saisissez un numéro de téléphone valide.",
+      "age": "Indiquez un âge supérieur ou égal à zéro.",
+      "weight": "Indiquez un poids supérieur à zéro.",
+      "time": "Choisissez une heure locale valide. Cette heure peut ne pas exister à la date choisie."
+    },
+    "phoneHelp": "J’utiliserai ce numéro pour vous contacter ou vous donner des nouvelles par WhatsApp.",
+    "communicationLanguageHelp": "Je peux échanger en roumain principalement par écrit.",
+    "calendar": {
+      "range": "Dates d’arrivée et de départ",
+      "rangeValue": "{arrival} – {departure}",
+      "chooseDeparture": "Choisir le départ",
+      "choose": "Choisir une date",
+      "next": "Mois suivant",
+      "previous": "Mois précédent",
+      "availability": "Je vous confirmerai personnellement les dates et mes disponibilités."
+    },
+    "submission": {
+      "received": "Votre demande a bien été reçue.",
+      "reference": "Votre référence est {reference}.",
+      "sent": "Un accusé de réception vous a été envoyé par e-mail. Stella vous contactera personnellement au sujet de ses disponibilités.",
+      "partial": "Stella a reçu votre demande, mais l’accusé de réception n’a pas pu être envoyé. Conservez votre référence. Vous n’avez pas besoin de renvoyer votre demande.",
+      "invalid": "Vérifiez vos informations, notamment les dates et heures, puis réessayez.",
+      "origin": "La demande n’a pas pu être traitée. Rouvrez la page de réservation et réessayez.",
+      "tooLarge": "La demande est trop volumineuse. Raccourcissez vos notes et réessayez.",
+      "rateLimit": "Trop de tentatives. Patientez avant de réessayer.",
+      "challenge": "La vérification de sécurité n’a pas abouti. Veuillez la relancer.",
+      "pending": "Votre demande est déjà en cours de traitement. Patientez avant de vérifier de nouveau.",
+      "unavailable": "L’envoi en ligne est temporairement indisponible. Vos informations sont toujours affichées.",
+      "delivery": "La réception n’a pas pu être confirmée. Vos informations sont toujours affichées. En cas de doute, contactez Stella avant de réessayer.",
+      "sending": "Envoi en cours…"
+    },
+    "mail": {
+      "whatsapp": "Échanger sur WhatsApp",
+      "notProvided": "Non renseigné",
+      "title": "Nous avons reçu votre demande de réservation",
+      "reference": "Référence",
+      "received": "Date de réception",
+      "greeting": "Bonjour {owner}, merci de m’avoir parlé de {dog}. J’ai bien reçu votre demande.",
+      "next": "Votre réservation reste à confirmer. Je vérifierai mes disponibilités et vous contacterai personnellement pour la suite et, si nécessaire, pour organiser une première rencontre. — Stella"
+    },
+    "seoTitle": "Demande de garde canine à Sânpetru",
+    "seoDescription": "Demandez une garde avec nuitée ou à la journée, une promenade ou une visite à domicile à Sânpetru, près de Brașov.",
+    "reviewLegal": "Avant d’envoyer votre demande, vous pouvez consulter la <privacy>politique de confidentialité</privacy> et les <terms>conditions de prestation</terms>. Chaque lien s’ouvre dans un nouvel onglet."
+  },
+  "legal": {
+    "pending": "À préciser avant l’ouverture commerciale",
+    "back": "Revenir à l’accueil",
+    "privacy": {
+      "title": "Politique de confidentialité",
+      "description": "Comment The Cozy Pack traite les demandes de garde, utilise la messagerie et protège les informations de réservation.",
+      "intro": "Voici ce qu’il advient de vos informations lorsque vous consultez le site, contactez Stella ou demandez une garde.",
+      "pending": "Confirmer l’identité et les coordonnées légales du responsable du traitement, les contrats et mécanismes de transfert des prestataires utilisés, ainsi que les règles de conservation des demandes, réservations, sauvegardes de messagerie et journaux d’hébergement.",
+      "sections": {
+        "identity": {
+          "title": "Qui traite vos informations ?",
+          "text": "Stella gère les demandes pour The Cozy Pack à Sânpetru, près de Brașov. Pour toute question ou demande relative à vos données, écrivez à <contact>notre adresse de contact</contact>. Les mentions légales du responsable du traitement restent à compléter avant l’ouverture commerciale."
+        },
+        "data": {
+          "title": "Quelles informations sont recueillies ?",
+          "text": "Le formulaire demande votre nom, votre e-mail, votre numéro de téléphone ou WhatsApp, le moyen et la langue de contact souhaités ainsi que la langue du site. Il recueille aussi la prestation, les dates, les horaires et, si nécessaire, l’adresse ou le secteur. Pour votre chien, il demande ses caractéristiques, son comportement, y compris les éventuels antécédents de morsure, ainsi que les informations utiles à sa garde, comme ses vaccins, allergies, traitements et habitudes. Vous pouvez ajouter des notes. Une référence et une date de réception sont associées à la demande envoyée. Ne transmettez que les informations utiles à sa prise en charge. Vos données de santé personnelles et vos coordonnées de paiement ne sont pas demandées."
+        },
+        "purposes": {
+          "title": "Pourquoi les utilisons-nous ?",
+          "text": "Ces informations servent à répondre, établir une estimation, vérifier que la prestation est adaptée, organiser une première rencontre et confirmer puis organiser la garde. Le traitement repose sur les démarches précontractuelles demandées par le client ou sur l’exécution du contrat lorsque la réservation est conclue (article 6, paragraphe 1, b du RGPD). La sécurité du formulaire et la prévention du spam et des doublons relèvent de l’intérêt légitime (article 6, paragraphe 1, f). <gdpr>Consulter le RGPD</gdpr>."
+        },
+        "delivery": {
+          "title": "Qui reçoit les données ?",
+          "text": "Lorsque les réservations réelles sont activées, le site transmet la demande complète à la messagerie professionnelle de Stella via Gmail et envoie un accusé de réception à l’adresse saisie. Les intervenants sont Stella, Google/Gmail, l’hébergeur et, si la vérification est activée, Cloudflare. Stella utilise vos coordonnées pour vous répondre et peut vous écrire manuellement sur WhatsApp si vous l’avez choisi. Le site n’intègre pas WhatsApp."
+        },
+        "retention": {
+          "title": "Combien de temps sont-elles conservées ?",
+          "text": "L’application n’a pas de base de données de réservation. Les brouillons restent dans le formulaire ouvert, sans sauvegarde dans le stockage du navigateur. Les demandes et les réponses restent dans la messagerie. Les durées de conservation des e-mails restent à définir. Les entrées techniques en mémoire qui limitent les abus et les doublons expirent au bout d’une heure ou de 24 heures selon leur rôle. La conservation des journaux et sauvegardes d’hébergement reste à confirmer."
+        },
+        "cookies": {
+          "title": "Cookies et services externes",
+          "text": "Le cookie de session NEXT_LOCALE sert à la navigation dans les langues du site. Le site n’utilise aucun traceur publicitaire ou d’audience. Lorsque la réservation publique est activée, Cloudflare Turnstile se charge à l’étape de vérification pour détecter les soumissions automatisées et peut traiter des signaux du navigateur, de l’appareil et du réseau. Les paramètres définitifs de l’hébergeur et du widget devront être contrôlés pour identifier tout autre cookie éventuel. <cloudflare>Notice de confidentialité de Turnstile</cloudflare>."
+        },
+        "transfers": {
+          "title": "Transferts internationaux",
+          "text": "Gmail et, selon la configuration, Cloudflare ou l’hébergeur peuvent traiter des données en dehors de l’Espace économique européen. Les destinations, rôles contractuels et garanties applicables aux comptes et à l’hébergement effectivement utilisés restent à confirmer avant l’ouverture commerciale. <google>Politique de confidentialité de Google</google> · <transfers>Cadres de transfert de Google</transfers>."
+        },
+        "rights": {
+          "title": "Quels sont vos droits ?",
+          "text": "Selon la situation, vous pouvez demander l’accès à vos données, leur rectification, leur effacement, la limitation du traitement ou la portabilité, ou vous opposer à un traitement fondé sur l’intérêt légitime. Pour exercer vos droits, écrivez à <contact>notre adresse de contact</contact>. Vous pouvez aussi saisir une autorité de contrôle, notamment <authority>l’autorité roumaine de protection des données (ANSPDCP)</authority>."
+        }
+      }
+    },
+    "terms": {
+      "title": "Conditions de prestation",
+      "description": "Les prestations, tarifs et modalités de réservation et d’annulation de The Cozy Pack à Sânpetru, près de Brașov.",
+      "intro": "Ces conditions présentent les prestations et les règles de réservation actuellement proposées par The Cozy Pack.",
+      "pending": "Confirmer l’identité légale du prestataire et les mentions professionnelles obligatoires, les modalités de règlement et de facturation, la formation du contrat, les droits de rétractation et voies de réclamation applicables, ainsi que les éventuelles modalités d’annulation à moins de 48 heures.",
+      "sections": {
+        "services": {
+          "title": "Prestations",
+          "text": "The Cozy Pack propose la garde avec nuitée, la garde à la journée, les promenades individuelles et les visites à domicile à Sânpetru et aux alentours."
+        },
+        "rates": {
+          "title": "Tarifs et dépassements",
+          "text": "Pour une nuitée, chaque période complète de {limit} h est facturée au tarif indiqué, avec un minimum d’une période. La garde à la journée inclut la durée affichée. Les {grace} premières minutes de dépassement sont offertes, puis chaque heure supplémentaire entamée coûte {rate} lei. Pour les nuitées, le supplément sur la période restante est plafonné à {cap} lei. Pour une garde de nuit ou de {limit} h et plus, choisissez la garde avec nuitée. Aucun supplément ne s’applique le week-end ou les jours fériés. Stella établit un devis personnalisé pour plusieurs chiens d’un même foyer."
+        },
+        "confirmation": {
+          "title": "Demandes et confirmation",
+          "text": "Le formulaire transmet une demande. L’accusé de réception indique seulement qu’elle est arrivée. Stella vérifie la disponibilité et l’adéquation de la prestation, puis confirme personnellement la réservation et son prix final. La première rencontre est gratuite."
+        },
+        "compatibility": {
+          "title": "Entente avec les autres chiens",
+          "text": "Les présentations dépendent de la compatibilité des chiens. Stella en parle avec vous lors de la première rencontre et peut prévoir des espaces séparés si nécessaire."
+        },
+        "care": {
+          "title": "Informations sur votre chien",
+          "text": "Indiquez les informations nécessaires à sa garde, notamment ses habitudes, son comportement, ses besoins de santé et les éventuels traitements utiles à sa prise en charge. Prévenez Stella si quelque chose change avant la garde."
+        },
+        "travel": {
+          "title": "Déplacements",
+          "text": "Si des frais de déplacement s’appliquent, Stella les confirme personnellement avec le prix final."
+        },
+        "cancellation": {
+          "title": "Annulation",
+          "text": "L’annulation est gratuite au moins {hours} h avant le début de la prestation. Cette règle ne limite pas vos droits légaux de consommateur. Pour annuler ou discuter d’un changement, contactez <contact>The Cozy Pack</contact>."
+        },
+        "payment": {
+          "title": "Paiement",
+          "text": "Le site ne propose pas de paiement en ligne."
+        }
+      }
+    }
+  }
+}

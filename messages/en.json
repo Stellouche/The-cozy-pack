@@ -1,0 +1,445 @@
+{
+  "site": {
+    "title": "The Cozy Pack | Personal dog care in Sânpetru",
+    "description": "Family-style dog boarding, daycare, individual walks and home visits in Sânpetru, near Brașov."
+  },
+  "home": {
+    "topBar": "Personal dog care · Sânpetru, Brașov",
+    "heroEyebrow": "A LITTLE MORE LIKE HOME",
+    "heroBadgeFirst": "Little pack.",
+    "heroBadgeSecond": "Big love.",
+    "skip": "Skip to content",
+    "navLabel": "Main navigation",
+    "language": "Language",
+    "menu": "Menu",
+    "about": "Meet me",
+    "services": "Services & rates",
+    "how": "How it works",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "heroFirst": "Good days.",
+    "heroSecond": "Cozy stays.",
+    "heroText": "Going away or just having a busy day? I’ll look after your dog in my own home, with familiar routines, walks and plenty of company.",
+    "heroAction": "Request a booking",
+    "heroNote": "A first meet & greet before their first stay.",
+    "fieldAlt": "Golden retriever lying in the grass with a ball",
+    "sofaAlt": "Dog resting on a sofa",
+    "fieldCaption": "Stock photo · Barnabas Davoti / Unsplash",
+    "sofaCaption": "Stock photo · Domingos Moreira / Pexels",
+    "proofHome": "Home-based",
+    "proofSmall": "Small-scale care",
+    "proofNews": "Photo updates",
+    "proofHomeText": "Not a kennel",
+    "proofSmallText": "Calm & personal",
+    "proofNewsText": "Stay in the loop",
+    "aboutTitle": "Hi, I'm Stella.",
+    "aboutText": "I work from home and share my days with Yuumi, my German Shepherd, and Yoshi, my Pomeranian. I love learning about dogs and their individual needs. I want your dog to feel comfortable, not just looked after.",
+    "aboutGarden": "Garden time and walks adapted to your dog",
+    "aboutSeparate": "Separate resting spaces when needed",
+    "packTitle": "Meet the Pack.",
+    "packText": "Two very different personalities, one little family.",
+    "yuumi": "Curious, energetic and always up for an adventure. Yuumi loves exploring the outdoors, learning new things and playing with her dog friends.",
+    "yoshi": "Small in size, but certainly not in personality. Yoshi is our little bundle of fluff, always ready to explore the world around him.",
+    "servicesTitle": "Care for every",
+    "servicesText": "From a quick walk to a weekend away, we’ll find a routine that works for your dog.",
+    "overnight": "Overnight stays",
+    "overnightText": "A full day and night in a family home.",
+    "daycare": "Daycare",
+    "daycareText": "Company, play, rest and walks while you’re busy.",
+    "walk": "Dog walks",
+    "walkText": "Individual walks at your dog’s pace.",
+    "visit": "Home visits",
+    "visitText": "Food, company and a check-in at their own home.",
+    "pricesNote": "For overnight stays and daycare, there’s a {grace}-minute grace period, then {rate} lei per additional hour started. Overnight extras are capped at {cap} lei for the remaining time.",
+    "pricingTerms": "The first meeting is free. No weekend or public holiday surcharge. For multiple dogs from the same household, ask for a personal quote. Free cancellation at least {hours} hours before the service. Stella confirms each booking personally. No online payment.",
+    "howTitle": "Let’s get to know",
+    "ask": "Send a request",
+    "askText": "Choose your service, dates and tell me about your dog.",
+    "meet": "Meet & greet",
+    "meetText": "We’ll meet before any first home stay and check compatibility.",
+    "confirm": "Confirm the booking",
+    "confirmText": "I’ll confirm the details personally, so you know exactly what to expect.",
+    "galleryTitle": "Gallery",
+    "faqContent": {
+      "title": "Good to know.",
+      "eyebrow": "A little peace of mind",
+      "intro": "Leaving your dog with someone new is a big step. Here’s what you can expect when they spend time with me.",
+      "categories": {
+        "stay": "Your dog's stay",
+        "wellbeing": "Compatibility & wellbeing",
+        "bookings": "Bookings & practical information"
+      },
+      "questions": {
+        "where": {
+          "question": "Where will my dog stay?",
+          "answer": "For daycare and overnight stays, I welcome your dog into my family home in Sânpetru. There’s a garden for time outdoors and quiet spaces to rest indoors."
+        },
+        "kennel": {
+          "question": "Will my dog be kept in a kennel or a cage?",
+          "answer": "No. I look after dogs in my home and can offer a separate space to rest if they need some quiet."
+        },
+        "alone": {
+          "question": "Will my dog be left alone?",
+          "answer": "I work from home and am usually around during the day. Tell me how your dog copes with time alone so we can talk through what a stay would look like."
+        },
+        "routine": {
+          "question": "Can you follow my dog's usual routine?",
+          "answer": "Yes, tell me about their usual mealtimes, walks and bedtime. I’ll use those details to plan their day and keep it as familiar as possible."
+        },
+        "dogs": {
+          "question": "Will my dog meet Yuumi and Yoshi?",
+          "answer": "It depends on how the dogs feel around each other. We’ll talk about introductions at our first meeting, and I can use separate spaces if needed."
+        },
+        "breeds": {
+          "question": "Do you accept dogs of all breeds and sizes?",
+          "answer": "I consider each dog individually. Tell me about their needs and how they get along with other dogs so we can see whether my home is a good fit."
+        },
+        "anxious": {
+          "question": "What if my dog is shy or anxious?",
+          "answer": "Tell me what helps them settle and what tends to worry them. We can take the first meeting slowly and see how they feel in the space."
+        },
+        "vaccinations": {
+          "question": "What vaccinations are required?",
+          "answer": "Please tell me about your dog’s vaccination record before we confirm a stay. We’ll discuss what information to bring."
+        },
+        "emergency": {
+          "question": "What happens in a veterinary emergency?",
+          "answer": "Before the stay, we’ll discuss how I can reach you and which vet you usually use. If something urgent happens, I’ll seek veterinary help and contact you as soon as I can."
+        },
+        "meet": {
+          "question": "Do we need to meet before booking?",
+          "answer": "For a first stay at my home, yes. It gives your dog a chance to meet me and explore the space, and gives us time to talk through their routine."
+        },
+        "bring": {
+          "question": "What should I bring for my dog's stay?",
+          "answer": "Bring their usual food, anything familiar that helps them settle, and instructions for any medication. We’ll go over the rest before the stay."
+        },
+        "updates": {
+          "question": "Will I receive photos and videos?",
+          "answer": "Yes, I’ll share photos or short videos during the stay so you can see how your dog is getting on."
+        },
+        "confirmation": {
+          "question": "Is my booking confirmed immediately?",
+          "answer": "No. I’ll confirm your booking personally after checking my availability and talking through your dog’s needs with you."
+        }
+      },
+      "contact": "Have another question about your dog’s stay? <link>Get in touch with me</link>."
+    },
+    "footer": {
+      "eyebrow": "Let's get in touch",
+      "title": "Let's talk about your dog.",
+      "intro": "Planning a trip, need a little help during the day, or just want to get to know me first? I'd love to hear from you.",
+      "booking": "Request a booking",
+      "tagline": "Good days. Cozy stays.",
+      "description": "Personal, home-based dog care in Sânpetru, Brașov.",
+      "explore": "Explore",
+      "services": "Services & rates",
+      "stella": "Meet Stella",
+      "pack": "Meet the Pack",
+      "how": "How it works",
+      "faq": "Good to know",
+      "contactHeading": "Get in touch",
+      "location": "Sânpetru, Brașov, Romania",
+      "languages": "English & French spoken.",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "credit": "Designed & developed by Stella."
+    },
+    "aboutEyebrow": "A real home, a real person",
+    "aboutRoutines": "Familiar sleeping and feeding routines",
+    "aboutLanguages": "English and French spoken",
+    "aboutPhotoAlt": "Portrait of Stella",
+    "packMediaPending": "Personal video coming soon",
+    "packEyebrow": "The little family behind it all",
+    "packMediaLabel": "Portrait of {name}",
+    "packPlay": "Play both videos",
+    "packPause": "Pause both videos",
+    "packProfile": "Meet {name}",
+    "quickActions": "Contact and booking",
+    "yuumiBreed": "Working-line German Shepherd",
+    "yoshiBreed": "Pomeranian",
+    "howEyebrow": "No rush, no pressure",
+    "howTitleEnd": "each other.",
+    "first": "First",
+    "next": "Next",
+    "then": "Then",
+    "servicesEyebrow": "Choose what suits you",
+    "servicesTitleEnd": "kind of day.",
+    "overnightAction": "Request a stay",
+    "daycareAction": "Request daycare",
+    "walkAction": "Request a walk",
+    "visitAction": "Request a visit"
+  },
+  "booking": {
+    "pageTitle": "A little more like home.",
+    "eyebrow": "Let’s plan their next stay",
+    "intro": "Tell me a little about what you need and your four-legged friend.",
+    "progress": "Booking progress",
+    "optional": "(optional)",
+    "dogIntro": "Every dog is different. I'd love to know a little more about yours so I can make their time with me as comfortable as possible.",
+    "dogHelp": "The more I know about your dog, the better I can care for them. Feel free to share their little habits, favourite activities, fears, routines or anything that helps them feel safe and at home.",
+    "dogPlaceholder": "Tell me a little more about your dog...",
+    "back": "Back",
+    "continue": "Continue",
+    "returnReview": "Return to review",
+    "send": "Send booking request",
+    "demoText": "Portfolio demo. Please use fictional details. No booking request is sent or saved.",
+    "demoBadge": "Demo complete",
+    "completeTitle": "You’ve finished the demo.",
+    "completeText": "No request was sent and no reservation was made. The details entered have been cleared.",
+    "returnHome": "Back to the homepage",
+    "summary": "Your request",
+    "chooseForSummary": "Choose a service to see it here.",
+    "estimate": "Estimated price",
+    "pricePending": "To be confirmed personally",
+    "priceAmount": "{amount, number} lei",
+    "estimateNote": "Stella will confirm the final price and availability personally.",
+    "pricing": {
+      "hoursMinutes": "{hours} h {minutes} min",
+      "hours": "{hours} h",
+      "minutes": "{minutes} min",
+      "base": "Base price",
+      "extra": "Additional hours",
+      "extraAmount": "{hours} h × {rate} lei = {amount, number} lei",
+      "extraCapped": "{hours} h × {rate} lei, capped at {amount, number} lei",
+      "total": "Estimated total",
+      "travelLabel": "Travel costs",
+      "travelPending": "To be confirmed personally if applicable",
+      "travelNote": "Any travel costs will be confirmed personally.",
+      "daycareLimit": "For care overnight or lasting {hours} hours or more, choose Overnight stay."
+    },
+    "timeZone": "Dates and times use local time in Sânpetru (Europe/Bucharest).",
+    "edit": "Edit",
+    "editSection": "Edit {section}",
+    "ageValue": "{value} {unit}",
+    "reviewNotice": "This is a booking request, not a confirmed reservation. I'll review your details and get in touch personally to confirm availability and arrange a first meeting if needed.",
+    "fixErrors": "Please check the highlighted fields.",
+    "steps": {
+      "service": "Service",
+      "dates": "Dates",
+      "owner": "You",
+      "dog": "Your dog",
+      "review": "Review"
+    },
+    "titles": {
+      "service": "How can I help?",
+      "dates": "When do you need me?",
+      "owner": "A little about you.",
+      "dog": "Let's meet your dog.",
+      "review": "Let's double-check."
+    },
+    "groups": {
+      "general": "General information",
+      "behaviour": "Behaviour and sociability",
+      "health": "Health and wellbeing",
+      "routines": "Routines and extra information",
+      "needs": "Behaviour and individual needs"
+    },
+    "services": {
+      "overnight": "Overnight stay",
+      "daycare": "Daycare",
+      "walk": "Dog walk",
+      "visit": "Home visit"
+    },
+    "rates": {
+      "overnight": "{amount} lei / {hours} h",
+      "daycare": "{amount} lei for up to {hours} h",
+      "short": "{shortMinutes} min: {shortPrice} lei · {longMinutes} min: {longPrice} lei"
+    },
+    "fields": {
+      "service": "Service",
+      "arrival": "Arrival date",
+      "departure": "Departure date",
+      "start": "Drop-off time",
+      "end": "Pick-up time",
+      "serviceDate": "Service date",
+      "preferredTime": "Preferred time",
+      "duration": "Duration",
+      "area": "Address or service area",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Email address",
+      "phone": "Phone / WhatsApp",
+      "method": "Preferred contact method",
+      "communicationLanguage": "Preferred communication language",
+      "websiteLanguage": "Website language",
+      "dogName": "Dog’s name",
+      "breed": "Breed",
+      "age": "Age",
+      "ageUnit": "Age unit",
+      "weight": "Approximate weight (kg)",
+      "sex": "Sex",
+      "sterilised": "Spayed / neutered?",
+      "spayed": "Is she spayed?",
+      "neutered": "Is he neutered?",
+      "social": "How does your dog feel around other dogs?",
+      "people": "Is your dog comfortable around new people?",
+      "bite": "Has your dog ever bitten a person or another animal?",
+      "biteDetails": "What was happening at the time?",
+      "vaccinations": "Are their vaccinations up to date?",
+      "allergies": "Does your dog have any allergies?",
+      "allergyDetails": "Tell me about their allergies",
+      "medication": "Does your dog take any medication?",
+      "medicationDetails": "Tell me about their medication",
+      "separation": "Does your dog experience separation anxiety?",
+      "concerns": "Any other health or behavioural concerns?",
+      "routines": "Feeding, sleeping or other routines",
+      "anything": "Anything else I should know?"
+    },
+    "choices": {
+      "30": "30 minutes",
+      "60": "60 minutes",
+      "email": "Email",
+      "whatsapp": "WhatsApp",
+      "en": "English",
+      "ro": "Romanian",
+      "fr": "French",
+      "months": "months",
+      "years": "years",
+      "male": "Male",
+      "female": "Female",
+      "yes": "Yes",
+      "no": "No",
+      "unsure": "Not sure",
+      "playful": "Friendly and playful",
+      "calm": "Friendly but prefers calm company",
+      "shy": "Shy or needs time to adjust",
+      "reactive": "Reactive around other dogs",
+      "space": "Prefers their own space",
+      "warm": "Needs time to warm up"
+    },
+    "errors": {
+      "required": "Please complete this field.",
+      "past": "Choose a date or time that hasn’t passed in Sânpetru.",
+      "period": "Departure must be after arrival. For an overnight stay, choose a later departure date.",
+      "overnightRequired": "Choose Overnight stay for this duration.",
+      "email": "Enter a valid email address.",
+      "phone": "Enter a valid phone number.",
+      "age": "Enter an age of zero or more.",
+      "weight": "Enter a weight greater than zero.",
+      "time": "Choose a valid local time. This time may not exist on the selected date."
+    },
+    "phoneHelp": "I'll use this number to contact you or share updates via WhatsApp.",
+    "communicationLanguageHelp": "I can communicate in Romanian mainly in writing.",
+    "calendar": {
+      "range": "Arrival and departure dates",
+      "rangeValue": "{arrival} — {departure}",
+      "chooseDeparture": "Choose departure",
+      "choose": "Choose a date",
+      "next": "Next month",
+      "previous": "Previous month",
+      "availability": "Dates and availability are subject to personal confirmation."
+    },
+    "submission": {
+      "received": "Your request has been received.",
+      "reference": "Your reference is {reference}.",
+      "sent": "An acknowledgement was sent to your email address. Stella will get in touch personally about availability.",
+      "partial": "Your request reached Stella, but the acknowledgement email could not be sent. Please keep your reference. There is no need to send your request again.",
+      "invalid": "Please review your details, including the dates and times, and try again.",
+      "origin": "The request could not be accepted. Reopen the booking page and try again.",
+      "tooLarge": "The request is too large. Shorten your notes and try again.",
+      "rateLimit": "Too many attempts. Please wait before trying again.",
+      "challenge": "The security check could not be confirmed. Please try the check again.",
+      "pending": "Your request is already being processed. Please wait before checking again.",
+      "unavailable": "Online submission is temporarily unavailable. Your details are still here.",
+      "delivery": "We couldn’t confirm delivery. Your details are still here. If you’re unsure whether it arrived, please contact Stella before trying again.",
+      "sending": "Sending…"
+    },
+    "mail": {
+      "whatsapp": "Chat on WhatsApp",
+      "notProvided": "Not provided",
+      "title": "We received your booking request",
+      "reference": "Reference",
+      "received": "Received",
+      "greeting": "Hi {owner}, thank you for telling me about {dog}. I’ve received your request.",
+      "next": "Your reservation is still pending. I’ll review availability and get in touch personally to discuss the next steps and arrange a first meeting if needed. — Stella"
+    },
+    "seoTitle": "Request dog care in Sânpetru",
+    "seoDescription": "Request an overnight stay, daycare, a dog walk or a home visit with The Cozy Pack in Sânpetru, near Brașov.",
+    "reviewLegal": "Before sending your request, you can read the <privacy>Privacy Policy</privacy> and <terms>Terms of Service</terms>. Both links open in a new tab."
+  },
+  "legal": {
+    "pending": "To complete before commercial launch",
+    "back": "Back to the homepage",
+    "privacy": {
+      "title": "Privacy Policy",
+      "description": "How The Cozy Pack uses booking information, handles email requests and keeps data on its website.",
+      "intro": "Here’s what happens to your information when you browse the site, contact Stella or request dog care.",
+      "pending": "Confirm the controller’s full legal identity and contact details, the applicable provider contracts and data transfers, and the retention rules for enquiries, confirmed bookings, mail backups and hosting logs.",
+      "sections": {
+        "identity": {
+          "title": "Who handles your information?",
+          "text": "Stella handles enquiries for The Cozy Pack in Sânpetru, near Brașov. For privacy questions or requests, write to <contact>our contact address</contact>. The legal details of the data controller still need to be completed before commercial launch."
+        },
+        "data": {
+          "title": "What information do we receive?",
+          "text": "The booking form asks for your name, email and phone or WhatsApp number, your preferred contact method and language, and the website language. It also asks for the service, dates and times, and the address or area where needed. For your dog, it asks for identity and physical details, behaviour, including any previous bites, and relevant health and care information such as vaccinations, allergies, medication and routines. You can add optional notes. When you send a request, the site records a reference and receipt time. Please share only what’s needed for your dog’s care. We don’t ask for your own health information or payment details."
+        },
+        "purposes": {
+          "title": "Why do we use it?",
+          "text": "We use the information to respond, work out an estimate, assess whether the service is suitable, arrange a first meeting and confirm and organise the booking. The legal basis is taking steps at your request before entering a contract, or performing that contract where a booking is agreed (Article 6(1)(b) GDPR). Preventing spam and duplicate requests and keeping the form secure serve our legitimate interests (Article 6(1)(f)). <gdpr>Read the GDPR</gdpr>."
+        },
+        "delivery": {
+          "title": "Who receives the data?",
+          "text": "For live bookings, the site sends the full request to Stella’s professional inbox via Gmail and sends an acknowledgement to the email address you entered. The people and providers involved are Stella, Google/Gmail, the hosting provider and, where enabled, Cloudflare for the security check. Stella uses your contact details to respond. She may follow up manually on WhatsApp if you chose it. The site has no WhatsApp integration."
+        },
+        "retention": {
+          "title": "How long is it kept?",
+          "text": "The app has no booking database. Draft details stay in the open form and aren’t saved in browser storage. The booking emails and replies are kept in the mailbox. Their retention periods have yet to be set. In-memory anti-abuse and duplicate-request entries are designed to expire after one hour or 24 hours, depending on their purpose. Hosting log and backup retention still needs to be confirmed."
+        },
+        "cookies": {
+          "title": "Cookies and external services",
+          "text": "NEXT_LOCALE is a session cookie used for language navigation. The site uses no advertising or analytics trackers. When public booking is enabled, Cloudflare Turnstile loads at the review step to check for automated traffic and may process browser, device and network signals. The final hosting and widget settings will need to be checked for any other cookies. <cloudflare>Cloudflare’s Turnstile privacy notice</cloudflare>."
+        },
+        "transfers": {
+          "title": "International transfers",
+          "text": "Gmail and, where enabled, Cloudflare or the hosting provider may process data outside the European Economic Area. The destinations, contractual roles and applicable safeguards for the accounts and hosting actually used must be confirmed before commercial launch. <google>Google’s Privacy Policy</google> · <transfers>Google’s data transfer frameworks</transfers>."
+        },
+        "rights": {
+          "title": "Your rights",
+          "text": "Depending on the circumstances, you can request access, correction, erasure, restriction or portability, or object to processing based on legitimate interests. To make a request, write to <contact>our contact address</contact>. You can also lodge a complaint with a supervisory authority, including <authority>Romania’s data protection authority (ANSPDCP)</authority>."
+        }
+      }
+    },
+    "terms": {
+      "title": "Terms of Service",
+      "description": "The Cozy Pack’s dog care services, rates, booking confirmation and cancellation terms in Sânpetru, Brașov.",
+      "intro": "These terms describe the services and booking rules currently offered by The Cozy Pack.",
+      "pending": "Confirm the provider’s legal identity and required business details, invoicing and payment arrangements, how contracts are concluded, applicable consumer withdrawal and complaint procedures, and any cancellation arrangements less than 48 hours before a service.",
+      "sections": {
+        "services": {
+          "title": "Services",
+          "text": "The Cozy Pack offers overnight stays, daycare, individual dog walks and home visits in and around Sânpetru."
+        },
+        "rates": {
+          "title": "Rates and extra time",
+          "text": "For overnight stays, each full {limit}-hour period is charged at the listed rate, with a one-period minimum. Daycare includes the time shown above. A {grace}-minute grace period applies to additional time, then each additional hour started costs {rate} lei. The overnight supplement is capped at {cap} lei for the remaining time. For overnight care or care lasting {limit} hours or more, choose an overnight stay. There is no weekend or public holiday supplement. For dogs from the same household, Stella prepares a personal quote."
+        },
+        "confirmation": {
+          "title": "Requests and confirmations",
+          "text": "Sending the form is a booking request, and the acknowledgement only confirms receipt. Stella checks availability, discusses suitability and confirms the booking and final price personally. The first meeting is free."
+        },
+        "compatibility": {
+          "title": "Meeting the other dogs",
+          "text": "Introductions depend on how the dogs are likely to get along. Stella discusses this with you at the first meeting and can provide separate spaces when needed."
+        },
+        "care": {
+          "title": "Information about your dog",
+          "text": "Please share the details needed for care, including routines, behaviour, and any health needs or medication relevant to the service. Tell Stella if something changes before the booking."
+        },
+        "travel": {
+          "title": "Travel costs",
+          "text": "If travel costs apply, Stella will confirm them personally when discussing the final price."
+        },
+        "cancellation": {
+          "title": "Cancellations",
+          "text": "Cancellation is free at least {hours} hours before the service starts. This does not limit any statutory consumer rights that apply. To cancel or discuss a change, contact <contact>The Cozy Pack</contact>."
+        },
+        "payment": {
+          "title": "Payment",
+          "text": "This website does not take online payments."
+        }
+      }
+    }
+  }
+}

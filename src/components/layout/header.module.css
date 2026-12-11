@@ -1,0 +1,60 @@
+.location {
+  text-align: center;
+  padding: .35rem 1rem;
+  background: var(--sand);
+  font-size: .75rem;
+  font-weight: 650;
+  letter-spacing: .04em;
+}
+
+.shell { position: relative; z-index: 3; border-bottom: 1px solid var(--line); }
+.row { display: flex; align-items: center; justify-content: space-between; gap: .5rem; min-height: 66px; max-width: 1180px; }
+.controls, .languages { display: flex; align-items: center; }
+.languages a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  min-height: 44px;
+  border-radius: 50%;
+  font-size: .74rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.languages a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .35em; }
+.languages a:hover, .toggle:hover { background: var(--vanilla); }
+.toggle {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--ink);
+  border-radius: 50%;
+  color: inherit;
+  background: transparent;
+  cursor: pointer;
+}
+.desktop, .desktopBooking { display: none; }
+.mobilePanel {
+  position: absolute;
+  inset: 100% 0 auto;
+  padding: .5rem var(--gutter) 1rem;
+  border-bottom: 1px solid var(--line);
+  background: var(--cream);
+}
+.mobilePanel a {
+  display: flex;
+  min-height: 48px;
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+  font-weight: 650;
+  text-decoration: none;
+}
+@media (min-width: 1080px) {
+  .row { min-height: 76px; }
+  .row > a { font-size: 1.65rem; }
+  .mobile { display: none; }
+  .desktop { display: flex; gap: clamp(.75rem, 1.55vw, 1.45rem); }
+  .desktop a { font-size: .875rem; font-weight: 650; text-decoration: none; }
+  .desktop a:hover { text-decoration: underline; text-underline-offset: .25em; }
+  .desktopBooking { display: inline-flex; margin-inline-start: .55rem; white-space: nowrap; }
+}
